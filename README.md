@@ -1,13 +1,4 @@
-## Hi there 👋
-
-<!--
-**adil1491200/adil1491200** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...# 💫 About Me:
+# 💫 About Me:
 - 🔭 I'm currently working on **a FHIR R4 healthcare platform** (React 19 + .NET Core + Azure), including AI-powered clinical bots (RAG with AWS Bedrock + Pinecone) and role-based provider/patient portals and feature-rich business app combining a GrapesJS drag-and-drop page/email builder, mapping (Leaflet/ArcGIS), Kendo UI + Bootstrap + Material components, NgRx state, and an AI chat/image assistant, built for rich content editing and rendering.<br><br>- 🤝 I'm looking to collaborate on **open-source Angular / .NET Core projects**, and anything involving healthcare interoperability (FHIR) or RAG-based AI integrations<br><br>- 🌱 I'm currently learning **advanced Azure services (Health Data Services, Cosmos DB, CI pipelines) and AI/RAG architectures (AWS Bedrock, Pinecone)**<br><br>- 👀 I'm looking for help with **scaling real-time systems (SignalR) and optimizing AI chat layers for production (rate limiting, abuse detection)**<br><br>- 💬 Ask me about **.NET Core Clean Architecture, Angular/React 19, EF Core, FHIR healthcare systems, or RAG-based AI chatbots**<br><br>- ⚡ Fun fact: **I built an AI-powered clinical bot that lets doctors and patients have context-aware conversations about medical records — combining FHIR healthcare data with RAG and Microsoft's Healthcare Bot service**
 
 
@@ -25,9 +16,3 @@ Here are some ideas to get you started:
 [![](https://komarev.com/ghpvc/?username=adil1491200&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
